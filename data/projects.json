@@ -9,6 +9,7 @@
       "/images/nexisode-show.png",
       "/images/nexisode-my-shows.png"
     ],
+    "github": "https://github.com/Ulvounth/Nexisode",
     "tags": [
       "React Native",
       "Expo",
