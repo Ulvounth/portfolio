@@ -113,7 +113,8 @@ describe("projects", () => {
       expect(project.tags.length).toBeGreaterThan(0);
       expectUnique(project.tags);
       expect(project.images.length).toBeGreaterThan(0);
-      expect(new URL(project.github).protocol).toBe("https:");
+      if (project.github)
+        expect(new URL(project.github).protocol).toBe("https:");
       if (project.live) expect(new URL(project.live).protocol).toBe("https:");
       for (const image of project.images) {
         expect(existsSync(publicFile(image)), image).toBe(true);

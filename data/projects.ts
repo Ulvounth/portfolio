@@ -7,7 +7,8 @@ export interface Project {
   title: string;
   description: string;
   images: string[];
-  github: string;
+  // Left out when the repository is private.
+  github?: string;
   live?: string;
   tags: string[];
 }

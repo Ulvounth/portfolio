@@ -6,6 +6,8 @@ export default function ProjectLinks({ project }: { project: Project }) {
     { href: project.github, text: "GitHub Repo", variant: "primary" },
     { href: project.live, text: "Live Site", variant: "secondary" },
   ] as const;
+  // A project without public links gets no empty navigation landmark.
+  if (!links.some((link) => link.href)) return null;
   return (
     <nav className="flex flex-wrap gap-3" aria-label={`${project.title} links`}>
       {links.map(

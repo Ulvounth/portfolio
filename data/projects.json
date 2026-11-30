@@ -1,5 +1,24 @@
 [
   {
+    "id": "nexisode",
+    "title": "Nexisode",
+    "description": "Nexisode is a mobile app for following TV series, and I'm still developing it. You can search for shows, follow them, see new and upcoming episodes and mark what you've watched. It has user accounts, English and Norwegian, and light and dark mode. I'm building it with React Native, Expo and TypeScript, with Supabase for user data and series data from TVmaze.",
+    "images": [
+      "/images/nexisode-overview.png",
+      "/images/nexisode-home.png",
+      "/images/nexisode-show.png",
+      "/images/nexisode-my-shows.png"
+    ],
+    "tags": [
+      "React Native",
+      "Expo",
+      "TypeScript",
+      "Supabase",
+      "TanStack Query",
+      "Jest"
+    ]
+  },
+  {
     "id": "holidaze",
     "legacyId": "1",
     "title": "Holidaze",

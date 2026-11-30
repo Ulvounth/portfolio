@@ -19,6 +19,13 @@ vi.mock("@/data/projects", () => ({
       github: "https://github.com/example/no-live",
       tags: ["Node"],
     },
+    {
+      id: "3",
+      title: "Private",
+      description: "No public links",
+      images: [],
+      tags: ["Expo"],
+    },
   ],
 }));
 import { systemPrompt } from "@/lib/server/chat-prompt";
@@ -28,5 +35,9 @@ describe("system prompt", () => {
     expect(systemPrompt).toContain("**Live**: https://with-live.example");
     expect(systemPrompt).not.toContain("undefined");
     expect(systemPrompt.match(/\*\*Live\*\*/g)).toHaveLength(1);
+  });
+
+  it("says when a project has no public repository", () => {
+    expect(systemPrompt.match(/ingen offentlig lenke/g)).toHaveLength(1);
   });
 });

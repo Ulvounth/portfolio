@@ -43,7 +43,9 @@ ${projects
       `- **Tech**: ${project.tags.join(", ")}`,
       `- **Portfolio**: /projects/${project.id}`,
       project.live && `- **Live**: ${project.live}`,
-      `- **GitHub**: ${project.github}`,
+      project.github
+        ? `- **GitHub**: ${project.github}`
+        : "- **GitHub**: ingen offentlig lenke. Ikke lag en.",
     ]
       .filter(Boolean)
       .join("\n"),
