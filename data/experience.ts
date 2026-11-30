@@ -33,11 +33,11 @@ export const experience = [
       "Three years of focused experience in front-end development, with thorough knowledge of HTML, CSS, JavaScript, React, TypeScript, and Next.js. Gained expertise in building advanced web applications using CSS frameworks like Bootstrap and Tailwind, along with tools such as Adobe XD and Figma.",
   },
   {
-    id: "hydro",
-    title: "Industry Worker, Hydro Aluminium Sunndal",
-    period: "Sep 2013 – May 2021",
+    id: "bilfinger",
+    title: "Operator, Bilfinger",
+    period: "Sep 2013 – May 2023",
     current: false,
     description:
-      "Engaged in various metallurgical process tasks, focusing heavily on teamwork in an industrial environment. This role reinforced skills in collaborative working environments and industrial operations.",
+      "Employed by Bilfinger and hired out to Hydro Aluminium Sunndal for about 90% of the time. Engaged in various metallurgical process tasks, focusing heavily on teamwork in an industrial environment. This role reinforced skills in collaborative working environments and industrial operations.",
   },
 ] as const;
