@@ -17,7 +17,7 @@ export const site = {
   // Browser chrome, PWA and share-image colour. Keep in sync with
   // --color-background in app/globals.css (tests/data-integrity.test.ts checks it).
   themeColor: "#0D1117",
-  updatedAt: "2026-11-30",
+  updatedAt: "2026-12-01",
   cv: "/cv/CV_Andreas_ES.pdf",
   social: {
     github: "https://github.com/Ulvounth",

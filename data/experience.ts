@@ -11,7 +11,7 @@ export const experience = [
   {
     id: "backend",
     title: "Backend Development, Noroff School of Technology and Digital Media",
-    period: "Started Oct 2024 · Completed",
+    period: "Oct 2024 – 2026",
     current: false,
     description:
       "Completed Backend Development studies, covering Programming Foundations, Front-End Technologies, Programming with Objects, Project Methodology, JavaScript Servers, Databases, REST APIs, and Server Deployment, with skills in .NET, Node.js, and full-stack development.",
