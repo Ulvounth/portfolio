@@ -18,7 +18,7 @@ export const site = {
   // --color-background in app/globals.css (tests/data-integrity.test.ts checks it).
   themeColor: "#0D1117",
   updatedAt: "2026-12-01",
-  cv: "/cv/CV_Andreas_ES.pdf",
+  cv: "/cv/CV_Andreas_Ulvund.pdf",
   social: {
     github: "https://github.com/Ulvounth",
     linkedin: "https://www.linkedin.com/in/andreas-ulvund-98066376/",

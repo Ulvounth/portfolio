@@ -38,15 +38,25 @@ const nextConfig = {
     qualities: [75],
   },
 
-  // Project URLs used to be numeric. Keep the old links working for search engines.
+  // Keep old links working: project URLs used to be numeric, and the CV had
+  // another file name.
   async redirects() {
-    return projects
+    const projectRedirects = projects
       .filter((project) => project.legacyId)
       .map((project) => ({
         source: `/projects/${project.legacyId}`,
         destination: `/projects/${project.id}`,
         permanent: true,
       }));
+
+    return [
+      ...projectRedirects,
+      {
+        source: "/cv/CV_Andreas_ES.pdf",
+        destination: "/cv/CV_Andreas_Ulvund.pdf",
+        permanent: true,
+      },
+    ];
   },
 
   // Headers for SEO and security
