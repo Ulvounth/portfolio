@@ -12,12 +12,12 @@ export const site = {
   email: "contact@andreasulvund.no",
   phone: "+4798643191",
   phoneDisplay: "+47 98 64 31 91",
-  location: "Torrevieja, Spain",
+  location: "Ciudad Quesada, Spain",
   countryCode: "ES",
   // Browser chrome, PWA and share-image colour. Keep in sync with
   // --color-background in app/globals.css (tests/data-integrity.test.ts checks it).
   themeColor: "#0D1117",
-  updatedAt: "2026-12-01",
+  updatedAt: "2026-12-02",
   cv: "/cv/CV_Andreas_Ulvund.pdf",
   social: {
     github: "https://github.com/Ulvounth",
